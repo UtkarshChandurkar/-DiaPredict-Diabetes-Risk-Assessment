@@ -1,0 +1,44 @@
+
+[theme]
+base = "light"
+font = "sans serif"
+baseRadius = "medium"
+showWidgetBorder = true
+showSidebarBorder = true
+
+# LIGHT MODE
+[theme.light]
+primaryColor = "#087F8C"
+backgroundColor = "#EAF2F6"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#183747"
+borderColor = "#C5D5DF"
+dataframeHeaderBackgroundColor = "#DCEAF0"
+chartCategoricalColors = ["#087F8C", "#3976B9", "#E59A45", "#8A68B5"]
+
+[theme.light.sidebar]
+backgroundColor = "#123F50"
+secondaryBackgroundColor = "#20596A"
+textColor = "#FFFFFF"
+primaryColor = "#48C5BB"
+borderColor = "#286274"
+
+# DARK MODE - MIDNIGHT OCEAN
+[theme.dark]
+primaryColor = "#35C2B5"
+backgroundColor = "#142F40"
+secondaryBackgroundColor = "#23485A"
+textColor = "#EDF7FA"
+borderColor = "#35596B"
+dataframeHeaderBackgroundColor = "#23485A"
+chartCategoricalColors = ["#35C2B5", "#72B7EA", "#F1B36F", "#B99BE8"]
+
+[theme.dark.sidebar]
+backgroundColor = "#0C202D"
+secondaryBackgroundColor = "#183747"
+textColor = "#EAF5F8"
+primaryColor = "#35C2B5"
+borderColor = "#294858"
+
+[server]
+runOnSave = true
